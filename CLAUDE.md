@@ -46,7 +46,7 @@
 
 - 一個 milestone 一個 commit，commit message 用英文，格式：feat(M2): ...
 
-- 在 PROGRESS.md 寫一份**「給使用者的試用清單」**（見下方）
+- 在 PROGRESS.md 寫一份「**給使用者的試用清單**」（見下方）
 
 ## 給使用者的試用清單（非常重要）
 
